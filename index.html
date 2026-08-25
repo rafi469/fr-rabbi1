@@ -1,0 +1,4035 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>my websaed </title>
+
+    <style>
+    html {
+    scroll-behavior: smooth;
+}
+        body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkblue;
+            font-size: 35px;
+        }
+
+        p {
+            color: black;
+            font-size: 20px;
+        }
+
+button {
+    background: linear-gradient(45deg, #0066ff, #00ccff);
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+    </style>
+</head>
+
+<body>
+    <nav class="top-menu">
+
+  <div class="menu-logo">FR RABBI </div>
+
+  <div class="menu-links">
+
+    <a href="#about">ABOUT</a>
+    <a href="#skills">SKILLS</a>
+    <a href="#services">SERVICES</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#contact">CONTACT</a>
+
+  </div>
+
+</nav>
+
+<style>
+
+.top-menu {
+  width: 92%;
+  max-width: 900px;
+  margin: 15px auto 40px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  background: #18072D;
+  border: 1px solid #FFD700;
+  border-radius: 25px;
+
+  box-shadow: 0 10px 60px #00000066;
+}
+
+.menu-logo {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #FFD000,
+    #FFF09A,
+    #FFB700
+  );
+
+  color: #18072D;
+
+  font-size: 14px;
+  font-weight: 1000;
+}
+
+.menu-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.menu-links a {
+  padding: 9px 50px;
+
+  color: #FFFFFF;
+
+  text-decoration: none;
+
+  border-radius: 10px;
+
+  font-size: 8px;
+
+  font-weight: 1000;
+
+  letter-spacing: 1px;
+}
+
+.menu-links a:hover {
+  color: #18072D;
+  background: #FFD700;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .top-menu {
+    flex-direction: column;
+  }
+
+  .menu-links {
+    gap: 4px;
+  }
+
+  .menu-links a {
+    padding: 7px 8px;
+    font-size: 7px;
+  }
+
+}
+
+</style>
+
+ ........
+<div id="home" class="hero-profile">
+
+  <div class="profile-card">
+
+    <!-- PHOTO -->
+
+    <div class="profile-photo">
+
+      <img src="rabbi.jpg" alt="Mohammad Fazle Rabbi">
+
+    </div>
+
+
+    <!-- TEXT -->
+
+    <div class="profile-content">
+
+      <div class="welcome-text">
+        ✦ WELCOME TO MY PORTFOLIO ✦
+      </div>
+
+      <h1>
+        MOHAMMAD
+        <span>FAZLE RABBI</span>
+      </h1>
+
+      <div class="profession-title">
+        WEB DESIGNER
+      </div>
+
+
+      <div class="quote-box">
+
+        <div class="quote-mark">“</div>
+
+        <p>
+          স্বপ্ন শুধু দেখলেই হবে না,<br>
+          স্বপ্ন পূরণের জন্য প্রতিদিন<br>
+          একটু একটু করে এগিয়ে যেতে হয়।
+        </p>
+
+        <small>
+          — My Philosophy
+        </small>
+
+      </div>
+
+
+      <a href="#contact" class="contact-btn">
+        CONTACT ME
+        <span>→</span>
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<style>
+
+.hero-profile{
+
+  width:100%;
+
+  padding:45px 10px;
+
+  box-sizing:border-box;
+
+}
+
+
+/* PURPLE RECTANGLE */
+
+.profile-card{
+
+  width:100%;
+
+  max-width:900px;
+
+  min-height:300px;
+
+  margin:auto;
+
+  padding:35px;
+
+  display:flex;
+
+  flex-direction:row;
+
+  align-items:center;
+
+  gap:30px;
+
+  box-sizing:border-box;
+
+  border-radius:18px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #6A1BB1 0%,
+      #421078 45%,
+      #250640 100%
+    );
+
+  border:2px solid #A855F766;
+
+  box-shadow:
+
+    0 20px 50px #00000088,
+
+    inset 0 0 50px #C084FC18;
+
+}
+
+
+/* PHOTO */
+
+.profile-photo{
+
+  width:180px;
+
+  height:180px;
+
+  flex-shrink:0;
+
+  padding:6px;
+
+  border-radius:18px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #FFD700,
+      #FFFFFF,
+      #A855F7,
+      #FFD700
+    );
+
+  box-shadow:
+
+    0 0 25px #FFD70077,
+
+    0 0 45px #A855F766;
+
+}
+
+
+.profile-photo img{
+
+  width:100%;
+
+  height:100%;
+
+  display:block;
+
+  object-fit:cover;
+
+  border-radius:13px;
+
+  border:4px solid #1B0630;
+
+}
+
+
+/* TEXT */
+
+.profile-content{
+
+  flex:1;
+
+  min-width:0;
+
+  text-align:left;
+
+}
+
+
+/* WELCOME */
+
+.welcome-text{
+
+  display:inline-block;
+
+  padding:8px 13px;
+
+  margin-bottom:12px;
+
+  border-radius:20px;
+
+  color:#FFD700;
+
+  background:#160525;
+
+  border:1px solid #FFD70088;
+
+  font-size:8px;
+
+  font-weight:1000;
+
+  letter-spacing:2px;
+
+  box-shadow:
+
+    0 4px 15px #00000055;
+
+}
+
+
+/* NAME */
+
+.profile-content h1{
+
+  margin:0;
+
+  color:#FFFFFF;
+
+  font-size:35px;
+
+  line-height:1.05;
+
+  font-weight:1000;
+
+  letter-spacing:2px;
+
+  text-shadow:
+
+    0 3px 10px #000000;
+
+}
+
+
+.profile-content h1 span{
+
+  display:block;
+
+  margin-top:5px;
+
+  color:#FFD700;
+
+  text-shadow:
+
+    0 2px 12px #000000;
+
+}
+
+
+/* WEB DESIGNER */
+
+.profession-title{
+
+  display:inline-block;
+
+  margin-top:15px;
+
+  padding:10px 18px;
+
+  border-radius:8px;
+
+  color:#160900;
+
+  background:#FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+  box-shadow:
+
+    0 7px 20px #FFD70055;
+
+}
+
+
+/* QUOTE */
+
+.quote-box{
+
+  position:relative;
+
+  margin-top:18px;
+
+  padding:14px 16px 12px 23px;
+
+  border-left:5px solid #FFD700;
+
+  border-radius:0 12px 12px 0;
+
+  background:#17052C;
+
+  box-shadow:
+
+    0 6px 20px #00000055;
+
+}
+
+
+.quote-mark{
+
+  position:absolute;
+
+  top:-12px;
+
+  left:4px;
+
+  color:#FFD700;
+
+  font-size:30px;
+
+  font-weight:1000;
+
+}
+
+
+.quote-box p{
+
+  margin:0;
+
+  color:#FFFFFF;
+
+  font-size:12px;
+
+  line-height:1.6;
+
+  font-weight:700;
+
+  text-shadow:
+
+    0 2px 6px #000000;
+
+}
+
+
+.quote-box small{
+
+  display:block;
+
+  margin-top:6px;
+
+  color:#D8C8E8;
+
+  font-size:8px;
+
+}
+
+
+/* BUTTON */
+
+.contact-btn{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  gap:9px;
+
+  margin-top:17px;
+
+  padding:11px 19px;
+
+  border-radius:8px;
+
+  text-decoration:none;
+
+  color:#170800;
+
+  background:#FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:2px;
+
+  box-shadow:
+
+    0 7px 20px #FFD70055;
+
+}
+
+
+.contact-btn span{
+
+  font-size:17px;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .profile-card{
+
+    padding:18px;
+
+    gap:13px;
+
+  }
+
+  .profile-photo{
+
+    width:110px;
+
+    height:110px;
+
+  }
+
+  .profile-content h1{
+
+    font-size:20px;
+
+  }
+
+  .welcome-text{
+
+    font-size:5px;
+
+    letter-spacing:1px;
+
+  }
+
+  .profession-title{
+
+    padding:7px 10px;
+
+    font-size:7px;
+
+    letter-spacing:2px;
+
+  }
+
+  .quote-box{
+
+    margin-top:10px;
+
+    padding:9px 8px 8px 16px;
+
+  }
+
+  .quote-box p{
+
+    font-size:8px;
+
+  }
+
+  .contact-btn{
+
+    margin-top:10px;
+
+    padding:8px 11px;
+
+    font-size:7px;
+
+  }
+
+}
+
+
+@media(max-width:400px){
+
+  .profile-card{
+
+    padding:12px;
+
+    gap:9px;
+
+  }
+
+  .profile-photo{
+
+    width:90px;
+
+    height:90px;
+
+  }
+
+  .profile-content h1{
+
+    font-size:16px;
+
+  }
+
+  .quote-box p{
+
+    font-size:7px;
+
+  }
+
+}
+
+</style>
+
+ 
+
+
+ 
+    <button> mysefe
+<section id="about">
+  <h2>About Me</h2>
+  
+  
+  
+  <p>আমি একজন আগ্রহী ও সৃজনশীল মানুষ। নতুন কিছু শেখা এবং নিজের দক্ষতা বাড়ানো আমার পছন্দ।</p>
+    
+  <section class="contact-color">
+
+  <div class="contact-title">
+    <span>✦</span>
+    <h2>Let's Connect</h2>
+    <p>Feel free to contact me</p>
+  </div>
+
+  <div class="contact-grid">
+
+    <a href="tel:+8801806093332" class="contact-card call">
+      <div class="icon">📞</div>
+      <h3>Call Me</h3>
+      <small>Contact Number</small>
+    </a>
+
+    <a href="mailto:frrabbiislam363@gmail.com" class="contact-card email">
+      <div class="icon">📧</div>
+      <h3>Email Me</h3>
+      <small>Send Email</small>
+    </a>
+
+    <a href="https://www.facebook.com/share/1DjzBcyZUk/" target="_blank" class="contact-card facebook">
+      <div class="icon">f</div>
+      <h3>Facebook</h3>
+      <small>Visit Profile</small>
+    </a>
+
+  </div>
+
+</section>
+
+<style>
+
+.contact-color {
+  margin: 30px 10px;
+  padding: 35px 15px;
+  border-radius: 30px;
+  text-align: center;
+  color: white;
+
+  background:
+    radial-gradient(circle at 15% 15%, #00e5ff55, transparent 30%),
+    radial-gradient(circle at 85% 20%, #ff00c855, transparent 30%),
+    radial-gradient(circle at 50% 100%, #7b00ff66, transparent 40%),
+    linear-gradient(135deg,#08001c,#111044,#001d35);
+
+  box-shadow: 0 15px 45px rgba(0,0,0,.45);
+}
+
+.contact-title span {
+  font-size: 32px;
+  color: #00eaff;
+}
+
+.contact-title h2 {
+  margin: 5px 0;
+  font-size: 30px;
+}
+
+.contact-title p {
+  color: #c8d8ff;
+  font-size: 13px;
+  margin-bottom: 28px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+}
+
+.contact-card {
+  aspect-ratio: 1 / 1;
+  border-radius: 22px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  color: white;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,.3);
+
+  transition: .3s;
+}
+
+.contact-card:active {
+  transform: scale(.94);
+}
+
+.call {
+  background: linear-gradient(145deg,#00c853,#00695c);
+}
+
+.email {
+  background: linear-gradient(145deg,#ff4081,#7b1fa2);
+}
+
+.facebook {
+  grid-column: 1 / 3;
+  width: calc(50% - 7px);
+  justify-self: center;
+
+  background: linear-gradient(145deg,#1877f2,#003c9e);
+}
+
+.icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,.2);
+  border: 1px solid rgba(255,255,255,.35);
+
+  border-radius: 18px;
+  font-size: 28px;
+  font-weight: bold;
+
+  margin-bottom: 12px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+.contact-card h3 {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+.contact-card small {
+  color: #eeeeee;
+}
+
+</style>
+      <section class="portfolio-pro">
+  <div class="portfolio-header">
+    <div class="portfolio-badge">✦ MY WORK</div>
+    <h2>My Portfolio</h2>
+    <p>Creative • Modern • Professional</p>
+  </div>
+
+  <div class="portfolio-grid">
+
+    <div class="pro-card">
+      <div class="pro-icon">💻</div>
+      <h3>Web Design</h3>
+      <p>আধুনিক ও সুন্দর ওয়েবসাইট ডিজাইন।</p>
+    </div>
+
+    <div class="pro-card">
+      <div class="pro-icon">🎨</div>
+      <h3>UI Design</h3>
+      <p>আকর্ষণীয় ও ব্যবহারবান্ধব ডিজাইন।</p>
+    </div>
+
+    <div class="pro-card">
+      <div class="pro-icon">📱</div>
+      <h3>Mobile Friendly</h3>
+      <p>সব ডিভাইসে সুন্দরভাবে দেখানোর ডিজাইন।</p>
+    </div>
+
+    <div class="pro-card">
+      <div class="pro-icon">👤</div>
+      <h3>Personal Site</h3>
+      <p>নিজের পরিচিতির জন্য সুন্দর ওয়েবসাইট।</p>
+    </div>
+
+    <div class="pro-card">
+      <div class="pro-icon">🚀</div>
+      <h3>Future Goal</h3>
+      <p>নতুন প্রযুক্তি শিখে আরও উন্নত কাজ করা।</p>
+    </div>
+
+  </div>
+
+</section>
+
+<style>
+
+.portfolio-pro {
+  margin: 30px 10px;
+  padding: 30px 15px;
+  border-radius: 28px;
+  color: white;
+  text-align: center;
+
+  background:
+    radial-gradient(circle at 10% 10%, rgba(0,200,255,.30), transparent 35%),
+    radial-gradient(circle at 90% 90%, rgba(160,60,255,.30), transparent 35%),
+    linear-gradient(135deg,#07111f,#111c36,#180d2d);
+
+  box-shadow: 0 15px 40px rgba(0,0,0,.35);
+}
+
+.portfolio-header h2 {
+  font-size: 30px;
+  margin: 10px 0 5px;
+}
+
+.portfolio-header p {
+  color: #b9c7da;
+  margin-bottom: 25px;
+}
+
+.portfolio-badge {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 30px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.2);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.portfolio-grid {
+  display: grid;
+
+  /* ঠিক ২টা করে পাশাপাশি */
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 14px;
+}
+
+/* একদম চতুর্ভুজ */
+.pro-card {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  box-sizing: border-box;
+  padding: 15px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(255,255,255,.20);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow:
+    0 8px 25px rgba(0,0,0,.30),
+    inset 0 1px 1px rgba(255,255,255,.15);
+
+  transition: .3s;
+}
+
+.pro-card:active {
+  transform: scale(.96);
+}
+
+.pro-icon {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+.pro-card h3 {
+  font-size: 16px;
+  margin: 5px 0 8px;
+}
+
+.pro-card p {
+  color: #c8d2df;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+</style>
+  
+  
+  
+  <section class="my-projects">
+
+  <div class="projects-head">
+    <small>✦ MY PROJECTS ✦</small>
+
+    <h2>
+      Creative <span>Works</span>
+    </h2>
+
+    <p>Modern • Creative • Professional</p>
+  </div>
+
+
+  <div class="projects-grid">
+
+
+    <!-- PROJECT 01 -->
+
+    <div class="project">
+
+      <div class="project-image">
+
+        <img
+          src="profile.jpg"
+          alt="Personal Portfolio"
+        >
+
+        <div class="project-number">01</div>
+
+      </div>
+
+      <div class="project-info">
+
+        <span>WEBSITE DESIGN</span>
+
+        <h3>Personal Portfolio</h3>
+
+        <a href="#">
+          View Project →
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- PROJECT 02 -->
+
+    <div class="project">
+
+      <div class="project-image">
+
+        <img
+          src="profile.jpg"
+          alt="Restaurant Website"
+        >
+
+        <div class="project-number">02</div>
+
+      </div>
+
+      <div class="project-info">
+
+        <span>WEB DESIGN</span>
+
+        <h3>Restaurant Website</h3>
+
+        <a href="#">
+          View Project →
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- PROJECT 03 -->
+
+    <div class="project">
+
+      <div class="project-image">
+
+        <img
+          src="profile.jpg"
+          alt="Fashion Store"
+        >
+
+        <div class="project-number">03</div>
+
+      </div>
+
+      <div class="project-info">
+
+        <span>ONLINE STORE</span>
+
+        <h3>Fashion Store</h3>
+
+        <a href="#">
+          View Project →
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- PROJECT 04 -->
+
+    <div class="project">
+
+      <div class="project-image">
+
+        <img
+          src="profile.jpg"
+          alt="Business Website"
+        >
+
+        <div class="project-number">04</div>
+
+      </div>
+
+      <div class="project-info">
+
+        <span>BUSINESS WEBSITE</span>
+
+        <h3>Business Website</h3>
+
+        <a href="#">
+          View Project →
+        </a>
+
+      </div>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+<style>
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.my-projects{
+
+  padding:60px 14px;
+
+  background:
+
+    radial-gradient(
+      circle at 10% 10%,
+      #ffd00025,
+      transparent 35%
+    ),
+
+    radial-gradient(
+      circle at 90% 90%,
+      #ff9d0025,
+      transparent 35%
+    );
+
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.projects-head{
+
+  text-align:center;
+
+  margin-bottom:30px;
+
+}
+
+
+.projects-head small{
+
+  color:#ffd21f;
+
+  font-size:9px;
+
+  font-weight:bold;
+
+  letter-spacing:2px;
+
+}
+
+
+.projects-head h2{
+
+  margin:10px 0 5px;
+
+  color:white;
+
+  font-size:31px;
+
+  font-weight:900;
+
+}
+
+
+.projects-head h2 span{
+
+  color:#ffd21f;
+
+  text-shadow:
+
+    0 0 10px #ffd21f88,
+
+    0 0 25px #ffb30055;
+
+}
+
+
+.projects-head p{
+
+  color:#aaa6a0;
+
+  font-size:10px;
+
+  letter-spacing:1px;
+
+}
+
+
+/* =========================
+   TWO BY TWO GRID
+========================= */
+
+.projects-grid{
+
+  max-width:700px;
+
+  margin:auto;
+
+  display:grid;
+
+  grid-template-columns:
+
+  repeat(2,1fr);
+
+  gap:14px;
+
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.project{
+
+  position:relative;
+
+  overflow:hidden;
+
+  border-radius:23px;
+
+  background:
+
+    linear-gradient(
+      145deg,
+      #29200a,
+      #100e08
+    );
+
+  border:
+
+    1px solid #ffd21f55;
+
+  box-shadow:
+
+    0 12px 30px #00000070,
+
+    0 0 18px #ffd21f18;
+
+  transition:.3s;
+
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+.project-image{
+
+  position:relative;
+
+  width:100%;
+
+  aspect-ratio:1/1;
+
+  overflow:hidden;
+
+}
+
+
+.project-image img{
+
+  width:100%;
+
+  height:100%;
+
+  display:block;
+
+  object-fit:cover;
+
+  transition:.4s;
+
+}
+
+
+/* Image Dark Overlay */
+
+.project-image::after{
+
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  background:
+
+    linear-gradient(
+      transparent 45%,
+      #050400cc 100%
+    );
+
+}
+
+
+/* =========================
+   NUMBER
+========================= */
+
+.project-number{
+
+  position:absolute;
+
+  top:8px;
+
+  right:8px;
+
+  z-index:3;
+
+  padding:5px 8px;
+
+  border-radius:9px;
+
+  color:#000000;
+
+  background:#ffd21f;
+
+  font-size:8px;
+
+  font-weight:900;
+
+  box-shadow:
+
+    0 0 12px #ffd21f99;
+
+}
+
+
+/* =========================
+   INFO
+========================= */
+
+.project-info{
+
+  padding:
+
+    0 12px
+
+    14px;
+
+}
+
+
+.project-info span{
+
+  color:#ffd21f;
+
+  font-size:7px;
+
+  font-weight:bold;
+
+  letter-spacing:1.4px;
+
+}
+
+
+.project-info h3{
+
+  margin:
+
+    5px 0 10px;
+
+  color:#ffffff;
+
+  font-size:14px;
+
+  font-weight:900;
+
+}
+
+
+/* =========================
+   YELLOW BUTTON
+========================= */
+
+.project-info a{
+
+  display:inline-block;
+
+  padding:
+
+    8px 13px;
+
+  border-radius:20px;
+
+  text-decoration:none;
+
+  color:#000000;
+
+  font-size:8px;
+
+  font-weight:900;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #ffd000,
+      #ffed70,
+      #ffae00
+    );
+
+  box-shadow:
+
+    0 5px 18px #ffd00066;
+
+}
+
+
+/* =========================
+   TOUCH EFFECT
+========================= */
+
+.project:active{
+
+  transform:scale(.96);
+
+}
+
+
+.project:active
+.project-image img{
+
+  transform:scale(1.07);
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media(max-width:380px){
+
+  .projects-grid{
+
+    gap:8px;
+
+  }
+
+  .project{
+
+    border-radius:17px;
+
+  }
+
+  .project-info{
+
+    padding:
+
+      0 8px
+
+      10px;
+
+  }
+
+  .project-info h3{
+
+    font-size:11px;
+
+  }
+
+  .project-info a{
+
+    padding:
+
+      7px 9px;
+
+    font-size:7px;
+
+  }
+
+}
+
+</style>
+   
+    
+    <section class="about-section">
+
+  <div class="about-heading">
+
+    <div class="about-label">
+      ✦ ABOUT ME ✦
+    </div>
+
+    <h2>
+      About <span>Me</span>
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <p>
+      Get to know me a little better
+    </p>
+
+  </div>
+
+
+  <div class="about-card">
+
+    <!-- Decorative glow -->
+    <div class="about-glow"></div>
+
+
+    <!-- Icon -->
+    <div class="about-icon">
+      ✦
+    </div>
+
+
+    <!-- Text -->
+    <div class="about-content">
+
+      <div class="hello-text">
+        HELLO, I'M
+      </div>
+
+      <h3>
+        Mohammad Fazle Rabbi
+      </h3>
+
+      <p>
+        I am a passionate web designer who loves
+        creating modern, beautiful and user-friendly
+        websites. I enjoy learning new things,
+        improving my skills and turning creative
+        ideas into attractive designs.
+      </p>
+
+
+      <div class="about-tags">
+
+        <span>CREATIVE</span>
+
+        <span>MODERN</span>
+
+        <span>DESIGNER</span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<style>
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section{
+
+  max-width:900px;
+
+  margin:auto;
+
+  padding:60px 12px;
+
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.about-heading{
+
+  text-align:center;
+
+  margin-bottom:30px;
+
+}
+
+
+.about-label{
+
+  display:inline-block;
+
+  padding:8px 16px;
+
+  border-radius:30px;
+
+  color:#FFD700;
+
+  background:#160726;
+
+  border:1px solid #FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+  box-shadow:
+    0 0 18px #FFD70022;
+
+}
+
+
+.about-heading h2{
+
+  margin:14px 0 6px;
+
+  color:#FFFFFF;
+
+  font-size:38px;
+
+  font-weight:1000;
+
+  letter-spacing:1px;
+
+  text-shadow:
+    0 3px 10px #000000;
+
+}
+
+
+.about-heading h2 span{
+
+  color:#FFD700;
+
+  -webkit-text-fill-color:#FFD700;
+
+  text-shadow:
+    0 0 18px #FFD70066;
+
+}
+
+
+.gold-line{
+
+  width:75px;
+
+  height:4px;
+
+  margin:10px auto;
+
+  border-radius:10px;
+
+  background:#FFD700;
+
+  box-shadow:
+    0 0 15px #FFD70088;
+
+}
+
+
+.about-heading p{
+
+  margin:0;
+
+  color:#F3EFFF;
+
+  font-size:11px;
+
+  font-weight:600;
+
+}
+
+
+/* =========================
+   ABOUT CARD
+========================= */
+
+.about-card{
+
+  position:relative;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:25px;
+
+  padding:32px;
+
+  overflow:hidden;
+
+  border-radius:30px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #32105A,
+      #160726,
+      #250B45
+    );
+
+  border:2px solid #6D3AA5;
+
+  box-shadow:
+
+    0 25px 55px #00000088,
+
+    inset 0 0 35px #8B5CF622;
+
+}
+
+
+/* =========================
+   PURPLE GLOW
+========================= */
+
+.about-glow{
+
+  position:absolute;
+
+  width:220px;
+
+  height:220px;
+
+  right:-90px;
+
+  top:-90px;
+
+  border-radius:50%;
+
+  background:#9B5CFF;
+
+  filter:blur(85px);
+
+  opacity:.18;
+
+}
+
+
+/* =========================
+   ICON
+========================= */
+
+.about-icon{
+
+  position:relative;
+
+  z-index:2;
+
+  width:78px;
+
+  height:78px;
+
+  flex-shrink:0;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  border-radius:23px;
+
+  color:#170800;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #FFD000,
+      #FFF09A,
+      #FFB700
+    );
+
+  font-size:30px;
+
+  font-weight:1000;
+
+  box-shadow:
+
+    0 10px 30px #FFD00055;
+
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.about-content{
+
+  position:relative;
+
+  z-index:2;
+
+}
+
+
+.hello-text{
+
+  margin-bottom:5px;
+
+  color:#FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+}
+
+
+.about-content h3{
+
+  margin:0 0 12px;
+
+  color:#FFFFFF;
+
+  font-size:23px;
+
+  font-weight:1000;
+
+  text-shadow:
+
+    0 3px 10px #000000;
+
+}
+
+
+.about-content p{
+
+  margin:0;
+
+  max-width:620px;
+
+  color:#FFFFFF;
+
+  font-size:12px;
+
+  line-height:1.9;
+
+  font-weight:600;
+
+  text-shadow:
+
+    0 2px 7px #000000;
+
+}
+
+
+/* =========================
+   TAGS
+========================= */
+
+.about-tags{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:9px;
+
+  margin-top:18px;
+
+}
+
+
+.about-tags span{
+
+  padding:8px 13px;
+
+  border-radius:25px;
+
+  color:#FFD700;
+
+  background:#2B1450;
+
+  border:1px solid #FFD70066;
+
+  font-size:8px;
+
+  font-weight:1000;
+
+  letter-spacing:1px;
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+  .about-section{
+
+    padding:45px 10px;
+
+  }
+
+  .about-card{
+
+    gap:16px;
+
+    padding:22px;
+
+  }
+
+  .about-icon{
+
+    width:58px;
+
+    height:58px;
+
+    font-size:22px;
+
+  }
+
+  .about-heading h2{
+
+    font-size:30px;
+
+  }
+
+  .about-content h3{
+
+    font-size:17px;
+
+  }
+
+  .about-content p{
+
+    font-size:10px;
+
+    line-height:1.8;
+
+  }
+
+}
+
+
+@media(max-width:400px){
+
+  .about-card{
+
+    gap:12px;
+
+    padding:17px;
+
+  }
+
+  .about-icon{
+
+    width:48px;
+
+    height:48px;
+
+    font-size:18px;
+
+  }
+
+  .about-content h3{
+
+    font-size:14px;
+
+  }
+
+  .about-content p{
+
+    font-size:9px;
+
+  }
+
+}
+
+</style>
+ <section id="skills" class="skills-section">
+
+  <div class="skills-heading">
+
+    <div class="skills-label">
+      ✦ MY SKILLS ✦
+    </div>
+
+    <h2>
+      What I <span>Can Do</span>
+    </h2>
+
+    <div class="skills-line"></div>
+
+    <p>
+      Skills I am learning and improving every day
+    </p>
+
+  </div>
+
+
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <div class="skill-icon">🌐</div>
+      <h3>HTML</h3>
+      <p>Web Structure</p>
+      <div class="skill-bar">
+        <span style="width:85%"></span>
+      </div>
+      <b>85%</b>
+    </div>
+
+
+    <div class="skill-card">
+      <div class="skill-icon">🎨</div>
+      <h3>CSS</h3>
+      <p>Web Design</p>
+      <div class="skill-bar">
+        <span style="width:75%"></span>
+      </div>
+      <b>75%</b>
+    </div>
+
+
+    <div class="skill-card">
+      <div class="skill-icon">⚡</div>
+      <h3>JavaScript</h3>
+      <p>Interactive Website</p>
+      <div class="skill-bar">
+        <span style="width:55%"></span>
+      </div>
+      <b>55%</b>
+    </div>
+
+
+    <div class="skill-card">
+      <div class="skill-icon">💡</div>
+      <h3>Web Design</h3>
+      <p>Creative Design</p>
+      <div class="skill-bar">
+        <span style="width:80%"></span>
+      </div>
+      <b>80%</b>
+    </div>
+
+  </div>
+
+</section>
+
+
+<style>
+
+.skills-section{
+
+  max-width:900px;
+
+  margin:auto;
+
+  padding:60px 12px;
+
+}
+
+
+.skills-heading{
+
+  text-align:center;
+
+  margin-bottom:30px;
+
+}
+
+
+.skills-label{
+
+  display:inline-block;
+
+  padding:8px 16px;
+
+  border-radius:30px;
+
+  color:#FFD700;
+
+  background:#160726;
+
+  border:1px solid #FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+}
+
+
+.skills-heading h2{
+
+  margin:14px 0 6px;
+
+  color:#FFFFFF;
+
+  font-size:36px;
+
+  font-weight:1000;
+
+}
+
+
+.skills-heading h2 span{
+
+  color:#FFD700;
+
+  text-shadow:0 0 15px #FFD70055;
+
+}
+
+
+.skills-line{
+
+  width:70px;
+
+  height:4px;
+
+  margin:10px auto;
+
+  border-radius:10px;
+
+  background:#FFD700;
+
+  box-shadow:0 0 15px #FFD70066;
+
+}
+
+
+.skills-heading p{
+
+  color:#EDE5F8;
+
+  font-size:11px;
+
+}
+
+
+/* GRID */
+
+.skills-grid{
+
+  display:grid;
+
+  grid-template-columns:
+
+    repeat(2, 1fr);
+
+  gap:18px;
+
+}
+
+
+/* CARD */
+
+.skill-card{
+
+  position:relative;
+
+  padding:22px;
+
+  border-radius:24px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #35105F,
+      #18072D
+    );
+
+  border:1px solid #8B5CF655;
+
+  box-shadow:
+
+    0 15px 35px #00000066,
+
+    inset 0 0 25px #9B5CFF11;
+
+}
+
+
+/* ICON */
+
+.skill-icon{
+
+  font-size:28px;
+
+  margin-bottom:10px;
+
+}
+
+
+/* TITLE */
+
+.skill-card h3{
+
+  margin:0;
+
+  color:#FFFFFF;
+
+  font-size:19px;
+
+  font-weight:1000;
+
+}
+
+
+.skill-card p{
+
+  margin:5px 0 15px;
+
+  color:#D8CCE8;
+
+  font-size:10px;
+
+}
+
+
+/* BAR */
+
+.skill-bar{
+
+  width:100%;
+
+  height:7px;
+
+  overflow:hidden;
+
+  border-radius:10px;
+
+  background:#0D0518;
+
+}
+
+
+.skill-bar span{
+
+  display:block;
+
+  height:100%;
+
+  border-radius:10px;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #FFD000,
+      #FFF09A
+    );
+
+  box-shadow:
+
+    0 0 12px #FFD00088;
+
+}
+
+
+/* PERCENT */
+
+.skill-card b{
+
+  display:block;
+
+  margin-top:8px;
+
+  color:#FFD700;
+
+  font-size:10px;
+
+  text-align:right;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .skills-grid{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .skills-heading h2{
+
+    font-size:30px;
+
+  }
+
+}
+
+</style>
+  
+
+    <section id="projects" class="projects-section">
+  <div class="projects-heading">
+
+    <div class="projects-label">
+      ✦ MY PROJECTS ✦
+    </div>
+
+    <h2>
+      My <span>Projects</span>
+    </h2>
+
+    <div class="projects-line"></div>
+
+    <p>
+      Some of my creative work and designs
+    </p>
+
+  </div>
+
+
+  <div class="projects-grid">
+
+
+    <!-- PROJECT 01 -->
+
+    <div class="project-card">
+
+      <div class="project-image">
+
+        <img
+          src="profile.jpg"
+          alt="My Project"
+        >
+
+        <div class="project-overlay">
+          VIEW PROJECT
+        </div>
+
+      </div>
+
+      <div class="project-info">
+
+        <span>01</span>
+
+        <h3>
+          Creative Website
+        </h3>
+
+        <p>
+          Modern and stylish website design.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- PROJECT 02 -->
+
+    <div class="project-card">
+
+      <div class="project-image">
+
+        <img
+          src="profile.jpg"
+          alt="My Project"
+        >
+
+        <div class="project-overlay">
+          VIEW PROJECT
+        </div>
+
+      </div>
+
+      <div class="project-info">
+
+        <span>02</span>
+
+        <h3>
+          Portfolio Design
+        </h3>
+
+        <p>
+          Clean and professional portfolio design.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- PROJECT 03 -->
+
+    <div class="project-card">
+
+      <div class="project-image">
+
+        <img
+          src="profile.jpg"
+          alt="My Project"
+        >
+
+        <div class="project-overlay">
+          VIEW PROJECT
+        </div>
+
+      </div>
+
+      <div class="project-info">
+
+        <span>03</span>
+
+        <h3>
+          Landing Page
+        </h3>
+
+        <p>
+          Attractive landing page for modern brands.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- PROJECT 04 -->
+
+    <div class="project-card">
+
+      <div class="project-image">
+
+        <img
+          src="profile.jpg"
+          alt="My Project"
+        >
+
+        <div class="project-overlay">
+          VIEW PROJECT
+        </div>
+
+      </div>
+
+      <div class="project-info">
+
+        <span>04</span>
+
+        <h3>
+          Creative Design
+        </h3>
+
+        <p>
+          Beautiful visual design and layout.
+        </p>
+
+      </div>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+<style>
+
+/* =========================
+   PROJECT SECTION
+========================= */
+
+.projects-section{
+
+  max-width:900px;
+
+  margin:auto;
+
+  padding:60px 12px;
+
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.projects-heading{
+
+  text-align:center;
+
+  margin-bottom:30px;
+
+}
+
+
+.projects-label{
+
+  display:inline-block;
+
+  padding:8px 16px;
+
+  border-radius:30px;
+
+  color:#FFD700;
+
+  background:#160726;
+
+  border:1px solid #FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+}
+
+
+.projects-heading h2{
+
+  margin:14px 0 6px;
+
+  color:#FFFFFF;
+
+  font-size:36px;
+
+  font-weight:1000;
+
+}
+
+
+.projects-heading h2 span{
+
+  color:#FFD700;
+
+  text-shadow:
+
+    0 0 15px #FFD70055;
+
+}
+
+
+.projects-line{
+
+  width:70px;
+
+  height:4px;
+
+  margin:10px auto;
+
+  border-radius:10px;
+
+  background:#FFD700;
+
+  box-shadow:
+
+    0 0 15px #FFD70066;
+
+}
+
+
+.projects-heading p{
+
+  margin:0;
+
+  color:#EDE5F8;
+
+  font-size:11px;
+
+}
+
+
+/* =========================
+   GRID
+========================= */
+
+.projects-grid{
+
+  display:grid;
+
+  grid-template-columns:
+
+    repeat(2,1fr);
+
+  gap:20px;
+
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.project-card{
+
+  overflow:hidden;
+
+  border-radius:25px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #35105F,
+      #18072D
+    );
+
+  border:
+
+    1px solid
+    #8B5CF655;
+
+  box-shadow:
+
+    0 15px 35px
+    #00000066;
+
+  transition:.25s;
+
+}
+
+
+.project-card:hover{
+
+  transform:translateY(-5px);
+
+  border-color:#FFD70088;
+
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+.project-image{
+
+  position:relative;
+
+  height:190px;
+
+  overflow:hidden;
+
+  background:#10051D;
+
+}
+
+
+.project-image img{
+
+  width:100%;
+
+  height:100%;
+
+  display:block;
+
+  object-fit:cover;
+
+  transition:.3s;
+
+}
+
+
+.project-card:hover
+.project-image img{
+
+  transform:scale(1.08);
+
+}
+
+
+/* =========================
+   OVERLAY
+========================= */
+
+.project-overlay{
+
+  position:absolute;
+
+  inset:0;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  color:#160900;
+
+  background:#FFD700CC;
+
+  font-size:10px;
+
+  font-weight:1000;
+
+  letter-spacing:2px;
+
+  opacity:0;
+
+  transition:.25s;
+
+}
+
+
+.project-card:hover
+.project-overlay{
+
+  opacity:1;
+
+}
+
+
+/* =========================
+   INFO
+========================= */
+
+.project-info{
+
+  position:relative;
+
+  padding:18px 20px 20px;
+
+}
+
+
+.project-info span{
+
+  color:#FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+}
+
+
+.project-info h3{
+
+  margin:6px 0 6px;
+
+  color:#FFFFFF;
+
+  font-size:17px;
+
+  font-weight:1000;
+
+}
+
+
+.project-info p{
+
+  margin:0;
+
+  color:#DCD2E8;
+
+  font-size:10px;
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+  .projects-grid{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .projects-heading h2{
+
+    font-size:30px;
+
+  }
+
+  .project-image{
+
+    height:200px;
+
+  }
+
+}
+
+</style>
+<section id="contact" class="contact-section">
+
+  <div class="contact-title">
+
+    <div class="contact-badge">
+      ✦ CONTACT ME ✦
+    </div>
+
+    <h2>
+      Let's <span>Connect</span>
+    </h2>
+
+    <div class="title-line"></div>
+
+    <p>
+      Feel free to contact me
+    </p>
+
+  </div>
+
+
+  <div class="contact-box">
+
+
+    <!-- PHONE -->
+
+    <div class="contact-card">
+
+      <div class="big-emoji">
+        📱
+      </div>
+
+      <div class="contact-text">
+
+        <small>
+          PHONE NUMBER
+        </small>
+
+        <h3>
+          01806093332
+        </h3>
+
+      </div>
+
+    </div>
+
+
+    <!-- EMAIL -->
+
+    <div class="contact-card">
+
+      <div class="big-emoji">
+        📧
+      </div>
+
+      <div class="contact-text">
+
+        <small>
+          GMAIL ADDRESS
+        </small>
+
+        <h3>
+          frrabbiislam363@gmail.com
+        </h3>
+
+      </div>
+
+    </div>
+
+
+    <!-- BANGLADESH -->
+
+    <div class="country-card">
+
+      <div class="country-emoji">
+        🇧🇩
+      </div>
+
+      <div class="country-text">
+
+        <small>
+          MY COUNTRY
+        </small>
+
+        <h3>
+          Bangladesh
+        </h3>
+
+        <p>
+          ❤️ Proudly from Bangladesh
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- MESSAGE BUTTON -->
+
+    <a
+      href="mailto:frrabbiislam363@gmail.com"
+      class="message-button"
+    >
+
+      <span>💌</span>
+
+      SEND ME A MESSAGE
+
+      <b>➜</b>
+
+    </a>
+
+
+  </div>
+
+</section>
+
+
+<style>
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section{
+
+  max-width:900px;
+
+  margin:auto;
+
+  padding:65px 12px;
+
+}
+
+
+.contact-title{
+
+  text-align:center;
+
+  margin-bottom:32px;
+
+}
+
+
+.contact-badge{
+
+  display:inline-block;
+
+  padding:9px 18px;
+
+  border-radius:30px;
+
+  color:#FFD700;
+
+  background:#160726;
+
+  border:1px solid #FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+  box-shadow:
+
+    0 0 18px #FFD70022;
+
+}
+
+
+.contact-title h2{
+
+  margin:15px 0 7px;
+
+  color:#FFFFFF;
+
+  font-size:40px;
+
+  font-weight:1000;
+
+  text-shadow:
+
+    0 3px 10px #000000;
+
+}
+
+
+.contact-title h2 span{
+
+  color:#FFD700;
+
+  text-shadow:
+
+    0 0 18px #FFD70066;
+
+}
+
+
+.title-line{
+
+  width:80px;
+
+  height:4px;
+
+  margin:11px auto;
+
+  border-radius:10px;
+
+  background:#FFD700;
+
+  box-shadow:
+
+    0 0 15px #FFD70088;
+
+}
+
+
+.contact-title p{
+
+  margin:0;
+
+  color:#EDE5F8;
+
+  font-size:11px;
+
+}
+
+
+/* =========================
+   MAIN BOX
+========================= */
+
+.contact-box{
+
+  padding:30px;
+
+  border-radius:32px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #45117D,
+      #17062C,
+      #32105A
+    );
+
+  border:
+
+    2px solid
+    #8B5CF655;
+
+  box-shadow:
+
+    0 25px 60px
+    #00000088;
+
+}
+
+
+/* =========================
+   CONTACT CARD
+========================= */
+
+.contact-card{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:20px;
+
+  padding:18px;
+
+  margin-bottom:15px;
+
+  border-radius:22px;
+
+  background:#FFFFFF0A;
+
+  border:1px solid #FFFFFF18;
+
+  transition:.25s;
+
+}
+
+
+.contact-card:hover{
+
+  transform:translateY(-3px);
+
+  border-color:#FFD70066;
+
+}
+
+
+/* =========================
+   BIG EMOJI
+========================= */
+
+.big-emoji{
+
+  width:72px;
+
+  height:72px;
+
+  flex-shrink:0;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  border-radius:22px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #FFD000,
+      #FFF09A,
+      #FFB700
+    );
+
+  font-size:38px;
+
+  box-shadow:
+
+    0 10px 30px
+    #FFD00055;
+
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+.contact-text small{
+
+  display:block;
+
+  margin-bottom:6px;
+
+  color:#FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+}
+
+
+.contact-text h3{
+
+  margin:0;
+
+  color:#FFFFFF;
+
+  font-size:15px;
+
+  font-weight:900;
+
+  word-break:break-word;
+
+}
+
+
+/* =========================
+   BANGLADESH
+========================= */
+
+.country-card{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:20px;
+
+  padding:20px;
+
+  margin-top:5px;
+
+  border-radius:24px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #063D24,
+      #062517
+    );
+
+  border:
+
+    1px solid
+    #28A74588;
+
+  box-shadow:
+
+    inset 0 0 30px
+    #28A74511;
+
+}
+
+
+.country-emoji{
+
+  width:82px;
+
+  height:82px;
+
+  flex-shrink:0;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  border-radius:25px;
+
+  background:#FFFFFF0D;
+
+  font-size:55px;
+
+  box-shadow:
+
+    0 0 25px
+    #28A74544;
+
+}
+
+
+.country-text small{
+
+  display:block;
+
+  color:#7CFFB2;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+}
+
+
+.country-text h
+    <footer class="site-footer">
+
+  <div class="footer-glow"></div>
+
+  <div class="footer-logo">
+    FRR
+  </div>
+
+  <h2>
+    Mohammad Fazle Rabbi
+  </h2>
+
+  <p>
+    Creating ideas. Building dreams. ✨
+  </p>
+
+  <div class="footer-line"></div>
+
+  <div class="footer-social">
+
+    <a href="#">🌐</a>
+
+    <a href="mailto:frrabbiislam363@gmail.com">
+      📧
+    </a>
+
+    <a href="tel:01806093332">
+      📱
+    </a>
+
+  </div>
+
+  <p class="copyright">
+    © 2026 Mohammad Fazle Rabbi. All Rights Reserved.
+  </p>
+
+  <div class="made-with">
+    Made with ❤️ in 🇧🇩 Bangladesh
+  </div>
+
+</footer>
+
+
+<style>
+
+.site-footer{
+
+  position:relative;
+
+  overflow:hidden;
+
+  margin-top:50px;
+
+  padding:50px 20px 30px;
+
+  text-align:center;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #18072D,
+      #35105F,
+      #160726
+    );
+
+  border-top:
+
+    2px solid
+    #FFD70055;
+
+  box-shadow:
+
+    0 -15px 45px
+    #00000066;
+
+}
+
+
+.footer-glow{
+
+  position:absolute;
+
+  width:220px;
+
+  height:220px;
+
+  left:50%;
+
+  top:-140px;
+
+  transform:translateX(-50%);
+
+  border-radius:50%;
+
+  background:#9B5CFF;
+
+  filter:blur(80px);
+
+  opacity:.18;
+
+}
+
+
+.footer-logo{
+
+  position:relative;
+
+  z-index:2;
+
+  width:75px;
+
+  height:75px;
+
+  margin:auto;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  border-radius:50%;
+
+  color:#160900;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #FFD000,
+      #FFF09A,
+      #FFB700
+    );
+
+  font-size:22px;
+
+  font-weight:1000;
+
+  letter-spacing:2px;
+
+  box-shadow:
+
+    0 0 30px
+    #FFD00055;
+
+}
+
+
+.site-footer h2{
+
+  position:relative;
+
+  z-index:2;
+
+  margin:18px 0 7px;
+
+  color:#FFFFFF;
+
+  font-size:22px;
+
+  font-weight:1000;
+
+  text-shadow:
+
+    0 3px 10px
+    #000000;
+
+}
+
+
+.site-footer > p{
+
+  position:relative;
+
+  z-index:2;
+
+  margin:0;
+
+  color:#EDE5F8;
+
+  font-size:11px;
+
+}
+
+
+.footer-line{
+
+  width:70px;
+
+  height:3px;
+
+  margin:20px auto;
+
+  border-radius:10px;
+
+  background:#FFD700;
+
+  box-shadow:
+
+    0 0 15px
+    #FFD70088;
+
+}
+
+
+/* SOCIAL */
+
+.footer-social{
+
+  position:relative;
+
+  z-index:2;
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:15px;
+
+  margin-bottom:22px;
+
+}
+
+
+.footer-social a{
+
+  width:52px;
+
+  height:52px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  border-radius:50%;
+
+  text-decoration:none;
+
+  background:#FFFFFF0D;
+
+  border:1px solid #FFD70055;
+
+  font-size:25px;
+
+  transition:.25s;
+
+}
+
+
+.footer-social a:hover{
+
+  transform:translateY(-5px);
+
+  background:#FFD700;
+
+}
+
+
+.copyright{
+
+  opacity:.75;
+
+  font-size:9px !important;
+
+}
+
+
+.made-with{
+
+  position:relative;
+
+  z-index:2;
+
+  margin-top:12px;
+
+  color:#FFD700;
+
+  font-size:9px;
+
+  font-weight:800;
+
+  letter-spacing:1px;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .site-footer{
+
+    padding:45px 15px 25px;
+
+  }
+
+  .site-footer h2{
+
+    font-size:18px;
+
+  }
+
+}
+
+</style>
+    
+    
+ <section id="services" class="services-section">
+     
+  <div class="services-heading">
+
+    <div class="services-label">
+      ✦ MY SERVICES ✦
+    </div>
+
+    <h2>
+      What I <span>Offer</span>
+    </h2>
+
+    <div class="services-line"></div>
+
+    <p>
+      Creative solutions for modern websites
+    </p>
+
+  </div>
+
+
+  <div class="services-grid">
+
+
+    <!-- SERVICE 1 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">
+        🌐
+      </div>
+
+      <h3>
+        Web Design
+      </h3>
+
+      <p>
+        Modern and attractive website designs
+        that look great on every device.
+      </p>
+
+      <div class="service-number">
+        01
+      </div>
+
+    </div>
+
+
+    <!-- SERVICE 2 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">
+        💻
+      </div>
+
+      <h3>
+        Website Development
+      </h3>
+
+      <p>
+        Clean and responsive websites built
+        with modern web technologies.
+      </p>
+
+      <div class="service-number">
+        02
+      </div>
+
+    </div>
+
+
+    <!-- SERVICE 3 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">
+        🎨
+      </div>
+
+      <h3>
+        Creative Design
+      </h3>
+
+      <p>
+        Beautiful layouts, colors and visual
+        designs that make websites stand out.
+      </p>
+
+      <div class="service-number">
+        03
+      </div>
+
+    </div>
+
+
+    <!-- SERVICE 4 -->
+
+    <div class="service-card">
+
+      <div class="service-icon">
+        📱
+      </div>
+
+      <h3>
+        Responsive Design
+      </h3>
+
+      <p>
+        Websites designed to work smoothly
+        on mobile, tablet and computer.
+      </p>
+
+      <div class="service-number">
+        04
+      </div>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+<style>
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services-section{
+
+  max-width:900px;
+
+  margin:auto;
+
+  padding:60px 12px;
+
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.services-heading{
+
+  text-align:center;
+
+  margin-bottom:30px;
+
+}
+
+
+.services-label{
+
+  display:inline-block;
+
+  padding:8px 16px;
+
+  border-radius:30px;
+
+  color:#FFD700;
+
+  background:#160726;
+
+  border:1px solid #FFD700;
+
+  font-size:9px;
+
+  font-weight:1000;
+
+  letter-spacing:3px;
+
+  box-shadow:
+
+    0 0 15px #FFD70022;
+
+}
+
+
+.services-heading h2{
+
+  margin:14px 0 6px;
+
+  color:#FFFFFF;
+
+  font-size:36px;
+
+  font-weight:1000;
+
+}
+
+
+.services-heading h2 span{
+
+  color:#FFD700;
+
+  text-shadow:
+
+    0 0 15px #FFD70055;
+
+}
+
+
+.services-line{
+
+  width:70px;
+
+  height:4px;
+
+  margin:10px auto;
+
+  border-radius:10px;
+
+  background:#FFD700;
+
+  box-shadow:
+
+    0 0 15px #FFD70066;
+
+}
+
+
+.services-heading p{
+
+  margin:0;
+
+  color:#EDE5F8;
+
+  font-size:11px;
+
+}
+
+
+/* =========================
+   GRID
+========================= */
+
+.services-grid{
+
+  display:grid;
+
+  grid-template-columns:
+
+    repeat(2,1fr);
+
+  gap:18px;
+
+}
+
+
+/* =========================
+   SERVICE CARD
+========================= */
+
+.service-card{
+
+  position:relative;
+
+  padding:25px;
+
+  overflow:hidden;
+
+  border-radius:25px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #35105F,
+      #18072D
+    );
+
+  border:
+
+    1px solid
+    #8B5CF655;
+
+  box-shadow:
+
+    0 15px 35px
+    #00000066,
+
+    inset 0 0 25px
+    #9B5CFF11;
+
+  transition:.25s;
+
+}
+
+
+.service-card:hover{
+
+  transform:translateY(-5px);
+
+  border-color:#FFD70088;
+
+  box-shadow:
+
+    0 20px 40px
+    #00000077,
+
+    0 0 25px
+    #FFD70022;
+
+}
+
+
+/* =========================
+   ICON
+========================= */
+
+.service-icon{
+
+  width:55px;
+
+  height:55px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  border-radius:18px;
+
+  background:#FFD700;
+
+  font-size:25px;
+
+  box-shadow:
+
+    0 8px 25px
+    #FFD70044;
+
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.service-card h3{
+
+  margin:18px 0 8px;
+
+  color:#FFFFFF;
+
+  font-size:18px;
+
+  font-weight:1000;
+
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.service-card p{
+
+  margin:0;
+
+  color:#E9E1F2;
+
+  font-size:10px;
+
+  line-height:1.8;
+
+  font-weight:600;
+
+}
+
+
+/* =========================
+   NUMBER
+========================= */
+
+.service-number{
+
+  position:absolute;
+
+  right:18px;
+
+  bottom:12px;
+
+  color:#FFD700;
+
+  opacity:.25;
+
+  font-size:28px;
+
+  font-weight:1000;
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+  .services-grid{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .services-heading h2{
+
+    font-size:30px;
+
+  }
+
+  .service-card{
+
+    padding:22px;
+
+  }
+
+}
+
+</style>  
+    
+    
+    
+    <footer style="
+  margin-top:50px;
+  padding:45px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#18072D,#45117D,#160726);
+  border-top:2px solid #FFD700;
+  border-radius:30px 30px 0 0;
+">
+
+  <div style="
+    width:70px;
+    height:70px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:#FFD700;
+    color:#18072D;
+    font-size:22px;
+    font-weight:1000;
+  ">
+    FRR
+  </div>
+
+  <h2 style="
+    color:white;
+    margin:18px 0 8px;
+    font-size:22px;
+  ">
+    Mohammad Fazle Rabbi
+  </h2>
+
+  <p style="
+    color:#EDE5F8;
+    font-size:11px;
+  ">
+    Creating ideas. Building dreams. ✨
+  </p>
+
+  <div style="
+    margin:20px auto;
+    width:70px;
+    height:3px;
+    background:#FFD700;
+    border-radius:10px;
+  "></div>
+
+  <div style="
+    font-size:28px;
+    margin:15px 0;
+  ">
+    🌐 &nbsp; 📧 &nbsp; 📱
+  </div>
+
+  <p style="
+    color:#D8CCE8;
+    font-size:9px;
+  ">
+    © 2026 Mohammad Fazle Rabbi. All Rights Reserved.
+  </p>
+
+  <p style="
+    color:#FFD700;
+    font-size:10px;
+    font-weight:bold;
+  ">
+    Made with ❤️ in 🇧🇩 Bangladesh
+  </p>
+
+</footer>
+    
+    
+</body>
+</html>
+  
