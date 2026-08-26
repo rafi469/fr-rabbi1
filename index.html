@@ -1101,7 +1101,254 @@ button {
 
 
 <style>
+    
+<!-- ================= MY VIDEOS ================= -->
 
+<section id="videos" class="my-videos">
+
+  <div class="videos-head">
+    <div class="video-badge">✦ MY VIDEOS ✦</div>
+
+    <h2>My <span>Videos</span></h2>
+
+    <p>My favourite videos</p>
+  </div>
+
+  <div class="videos-grid">
+
+    <!-- VIDEO 01 -->
+    <div class="video-card">
+      <div class="video-box">
+        <video controls preload="metadata">
+          <source src="rafi10.mp4" type="video/mp4">
+          তোমার ব্রাউজার ভিডিও চালাতে পারছে না।
+        </video>
+      </div>
+
+      <div class="video-info">
+        <h3>My Video 01</h3>
+
+        <button class="like-btn" onclick="likeVideo(this)">
+          ❤️ <span>0</span> Like
+        </button>
+      </div>
+    </div>
+
+
+    <!-- VIDEO 02 -->
+    <div class="video-card">
+      <div class="video-box">
+        <video controls preload="metadata">
+          <source src="rafi11.mp4" type="video/mp4">
+          তোমার ব্রাউজার ভিডিও চালাতে পারছে না।
+        </video>
+      </div>
+
+      <div class="video-info">
+        <h3>My Video 02</h3>
+
+        <button class="like-btn" onclick="likeVideo(this)">
+          ❤️ <span>0</span> Like
+        </button>
+      </div>
+    </div>
+
+
+    <!-- VIDEO 03 -->
+    <div class="video-card">
+      <div class="video-box">
+        <video controls preload="metadata">
+          <source src="rafi12.mp4" type="video/mp4">
+          তোমার ব্রাউজার ভিডিও চালাতে পারছে না।
+        </video>
+      </div>
+
+      <div class="video-info">
+        <h3>My Video 03</h3>
+
+        <button class="like-btn" onclick="likeVideo(this)">
+          ❤️ <span>0</span> Like
+        </button>
+      </div>
+    </div>
+
+
+    <!-- VIDEO 04 -->
+    <div class="video-card">
+      <div class="video-box">
+        <video controls preload="metadata">
+          <source src="rafi13.mp4" type="video/mp4">
+          তোমার ব্রাউজার ভিডিও চালাতে পারছে না।
+        </video>
+      </div>
+
+      <div class="video-info">
+        <h3>My Video 04</h3>
+
+        <button class="like-btn" onclick="likeVideo(this)">
+          ❤️ <span>0</span> Like
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<style>
+
+/* ================= VIDEO SECTION ================= */
+
+.my-videos{
+  width:94%;
+  max-width:900px;
+  margin:35px auto;
+  padding:35px 18px;
+  border-radius:28px;
+  text-align:center;
+  background:linear-gradient(
+    135deg,
+    #07111f,
+    #111c36,
+    #180d2d
+  );
+  box-shadow:0 15px 40px #0008;
+}
+
+.videos-head h2{
+  font-size:30px;
+  margin:8px 0;
+}
+
+.videos-head h2 span{
+  color:#ffd700;
+}
+
+.videos-head p{
+  color:#c8d2df;
+}
+
+.video-badge{
+  display:inline-block;
+  padding:7px 15px;
+  border-radius:20px;
+  color:#ffd700;
+  border:1px solid #ffd700;
+  font-size:9px;
+  letter-spacing:2px;
+}
+
+.videos-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+  margin-top:25px;
+}
+
+.video-card{
+  overflow:hidden;
+  border-radius:20px;
+  background:#ffffff12;
+  border:1px solid #ffffff22;
+  box-shadow:0 10px 25px #0006;
+}
+
+.video-box{
+  width:100%;
+  background:#000;
+  aspect-ratio:16/9;
+}
+
+.video-box video{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+}
+
+.video-info{
+  padding:14px;
+  text-align:left;
+}
+
+.video-info h3{
+  margin-bottom:10px;
+  color:white;
+  font-size:15px;
+}
+
+.like-btn{
+  border:none;
+  padding:8px 14px;
+  border-radius:20px;
+  color:white;
+  background:#ffffff18;
+  border:1px solid #ffffff30;
+  cursor:pointer;
+  font-size:11px;
+  font-weight:bold;
+}
+
+.like-btn:hover{
+  background:#ffd700;
+  color:#18072d;
+}
+
+.like-btn.liked{
+  background:#ff1744;
+  color:white;
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .videos-grid{
+    grid-template-columns:1fr;
+  }
+
+  .videos-head h2{
+    font-size:25px;
+  }
+
+}
+
+</style>
+
+
+<script>
+
+/* ================= VIDEO LIKE ================= */
+
+function likeVideo(button){
+
+  let number = button.querySelector("span");
+
+  let count = Number(number.innerText);
+
+  if(button.classList.contains("liked")){
+
+    count--;
+
+    button.classList.remove("liked");
+
+  }else{
+
+    count++;
+
+    button.classList.add("liked");
+
+  }
+
+  number.innerText = count;
+
+}
+
+</script>
+
+    
 /* =========================
    MAIN SECTION
 ========================= */
